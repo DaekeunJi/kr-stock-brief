@@ -10,7 +10,7 @@
 <link rel="manifest" href="/api/v1/briefing/mobile/manifest.json">
 <link rel="icon" type="image/svg+xml" href="/api/v1/briefing/mobile/icon.svg">
 <link rel="apple-touch-icon" href="/api/v1/briefing/mobile/icon.svg">
-<title>KR Brief · 2026-12-21 Mon</title>
+<title>KR Brief · 2026-12-22 Tue</title>
 <style>
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 html, body { margin: 0; padding: 0; }
@@ -126,8 +126,8 @@ footer {
 </div>
 <header>
   <h1>KR 시장 brief</h1>
-  <div class="meta">2026-12-21 Mon · 2026-12-21 20:53 대한민국 표준시</div>
-  
+  <div class="meta">2026-12-22 Tue · 2026-12-22 06:30 대한민국 표준시</div>
+  <div class="meta">⚠ 일부 데이터 수집 실패: briefing:ga_consensus — 해당 칸은 비어 있거나 생략됨</div>
   <div class="health"><span class="chip warn">라이브 single_signal_fallback</span><span class="chip buy">drift OK</span></div>
 </header>
 <main>
@@ -250,6 +250,14 @@ footer {
 </li>
 <li class="card">
   <div class="row1">
+    <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/098120/total">마이크로컨텍솔</a></span>
+    <span class="num">41.3</span>
+  </div>
+  <div class="row2">P 82.5 · S — · F 70.0</div>
+  <div class="row2 muted">패턴 double_bottom</div>
+</li>
+<li class="card">
+  <div class="row1">
     <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/000990/total">DB하이텍</a></span>
     <span class="num">39.9</span>
   </div>
@@ -290,6 +298,14 @@ footer {
 </li>
 <li class="card">
   <div class="row1">
+    <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/055550/total">신한지주</a></span>
+    <span class="num">38.7</span>
+  </div>
+  <div class="row2">P 82.3 · S — · F 60.0</div>
+  <div class="row2 muted">패턴 bullish_harami</div>
+</li>
+<li class="card">
+  <div class="row1">
     <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/088980/total">맥쿼리인프라</a></span>
     <span class="num">37.8</span>
   </div>
@@ -319,27 +335,7 @@ footer {
   </div>
   <div class="row2">P 84.3 · S — · F 50.0</div>
   <div class="row2 muted">패턴 bullish_engulfing</div>
-</li>
-<li class="card">
-  <div class="row1">
-    <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/386380/total">스카이랩스</a></span>
-    <span class="num">36.6</span>
-  </div>
-  <div class="row2">P 84.2 · S — · F 50.0</div>
-  <div class="row2 muted">패턴 hammer</div>
-</li>
-<li class="card">
-  <div class="row1">
-    <span class="ticker"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/007700/total">F&amp;F홀딩스</a></span>
-    <span class="num">35.7</span>
-  </div>
-  <div class="row2">P — · S 60.9 · F 70.0</div>
-  <div class="row2 muted">급등 MOMENTUM</div>
 </li></ul>
-</section>
-<section>
-  <h2>GA 합의 종목</h2>
-  <ul class="pills"><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/091700/total">파트론</a></li><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/179530/total">애드바이오텍</a></li><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/403870/total">HPSP</a></li><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/458870/total">씨어스</a></li><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/241710/total">코스메카코리아</a></li><li class="chip-pill"><a class="ticker-link" target="_blank" rel="noopener noreferrer" href="https://m.stock.naver.com/domestic/stock/138360/total">앤로보틱스</a></li></ul>
 </section>
 <section>
   <h2>테마 모멘텀</h2>
@@ -572,7 +568,7 @@ if ('serviceWorker' in navigator) {
    발행일(KST) != 열람일(KST)이고 열람 시각이 06:40 KST 이후면 경고. */
 (function() {
   try {
-    var pub = "2026-12-21 Mon".slice(0, 10);
+    var pub = "2026-12-22 Tue".slice(0, 10);
     /* epoch+9h 후 UTC 필드 = KST (클라이언트 타임존 무관) */
     var kst = new Date(Date.now() + 9 * 3600 * 1000);
     var today = kst.toISOString().slice(0, 10);
